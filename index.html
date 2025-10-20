@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Mi Portfolio - Karima</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif; 
+  }
+
+/* NAVBAR */
+  .navbar {
+    background-color: white;
+  }
+
+  .navbar-brand, .nav-link {
+    color: #4E6251 !important;
+    font-weight: 500;
+  }
+
+  .nav-link:hover {
+    color: #ffb6d9 !important;
+  }
+
+/* INICIO */
+  #inicio {
+    background-color: #4E6251;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px; 
+  }
+
+  #inicio h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+
+  #inicio p {
+    font-size: 1.2rem;
+    color: #94a797;
+    margin-bottom: 30px;
+  }
+
+/* SOBRE MI */
+  #sobre-mi {
+    background-color: #eae1da;
+  }
+
+  #sobre-mi h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #6b6057;
+  }
+
+  .card:hover {
+    transform: translateY(-10px); /* Esto hace que suba 10px al pasar el mouse */
+  }
+
+  .card-title {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #eae1da;
+  }
+
+  .card-text {
+    font-size: 1rem;
+    color: #eae1da;
+  }
+
+  .card-img-top {
+    height: 350px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px;
+  }
+
+/* CONTACTO */
+#contacto {
+    background-color: #4e6251;
+    padding: 100px 0;
+    color: white;
+  }
+
+  #contacto h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  #contacto form {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  #contacto label {
+    color: white;
+    font-weight: 500;
+  }
+
+  #contacto .form-control {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #222;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  }
+
+  #contacto textarea.form-control {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  #contacto button {
+    background-color: #ffffff;
+    color: #4e6251;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+  }
+
+  #contacto button:hover {
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 576px) {
+    #contacto {
+      padding: 70px 0;
+    }
+    #contacto h2 {
+      font-size: 2rem;
+    }
+  }
+
+/* BOTÓN */
+  .btn-custom {
+    background-color: #ffffff;
+    color: #4e6251;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 12px;
+    border: 2px solid #00000050;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.2s;
+  }
+
+  .btn-custom:hover {
+    background-color: #94a797;
+    transform: scale(1.05);
+  }
+
+/* MODAL PERSONALIZADO */
+  .modal-content {
+    border-radius: 10px;
+  }
+
+  .modal-header {
+    border-bottom: 1px solid #dee2e6;
+  }
+
+  .modal-title {
+    font-weight: 600;
+  }
+
+  .modal-body {
+    font-size: 1rem;
+    color: #333;
+  }
+
+/* FOOTER */
+#footer {
+    background-color: #94a797;
+    color: #333;
+    text-align: center;
+  }
+
+  #footer p {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  /* Transición suave al pasar el mouse */
+  #footer:hover {
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+  }
+  </style>
+</head>
+
+<body>
+<head>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Mi Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio">
+  <h2>Karima Houri Jabbari</h2>
+  <p>Técnica de preimpresión y futura diseñadora gráfica ✌️</p>
+  <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#acercaModal">
+    Saber más
+  </button>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="acercaModal" tabindex="-1" aria-labelledby="acercaModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="acercaModalLabel">Acerca de mí</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        Soy Karima Houri, tengo 22 años y soy de España. Me considero una persona empática y trabajadora, siempre con ganas de aprender cosas nuevas.
+        Actualmente, estoy estudiando el FP de Grado Superior en DEPIM por las tardes, mientras lo compagino con mi trabajo por las mañanas en el sector del packaging. Me gusta lo que hago y valoro el buen ambiente y la colaboración con mis compañeros de trabajo.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- SOBRE MI -->
+<section id="sobre-mi" class="py-5">
+	<div class="container text-center">
+    <h2 class="mb-5">Sobre mí</h2>
+    <div class="row align-items-center g-4">
+
+<!-- Carta 1 -->
+      <div class="col">
+        <div class="card shadow" style="border-radius: 12px;">
+          <img src="estudios.jpg" class="card-img-top" alt="Estudios" style="height: 250px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+          <div class="card-body" style="background-color: #6b6057; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;">
+            <h5 class="card-title">Estudios</h5>
+            <p class="card-text">Graduada en Preimpresión Digital y actualmente aprendiendo el Grado Superior de DEPIM.</p>
+          </div>
+        </div>
+      </div>
+
+<!-- Carta 2 -->
+      <div class="col">
+        <div class="card shadow" style="border-radius: 12px;">
+          <img src="experiencia.jpeg" class="card-img-top" alt="Experiencia" style="height: 250px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+          <div class="card-body" style="background-color: #6b6057; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;">
+            <h5 class="card-title">Experiencia</h5>
+            <p class="card-text">Prácticas en una empresa de packaging, donde estoy actualmente contratada y lo compagino con mis estudios.</p>
+          </div>
+        </div>
+      </div>
+
+<!-- Carta 3 -->
+      <div class="col">
+        <div class="card shadow" style="border-radius: 12px;">
+          <img src="hobbies.jpeg" class="card-img-top" alt="Hobbies" style="height: 250px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+          <div class="card-body" style="background-color: #6b6057; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;">
+            <h5 class="card-title">Hobbies</h5>
+            <p class="card-text">Me gusta leer mangas, tomar fotos y pasar tiempo con mi familia. También disfruto viajar y aprender cosas nuevas.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 text-white">Contacto</h2>
+
+    <form class="mx-auto" style="max-width: 500px;">
+      <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input type="text" id="nombre" class="form-control" placeholder="Introduce tu nombre">
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Correo electrónico</label>
+        <input type="email" id="email" class="form-control" placeholder="ejemplo@correo.com">
+      </div>
+
+      <div class="mb-3">
+        <label for="mensaje" class="form-label">Mensaje</label>
+        <textarea id="mensaje" class="form-control" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-light px-3">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container text-center py-3">
+    <p>© 2025 Mi Portfolio</p>
+  </div>
+</footer>
+
+</body>
+</html>
